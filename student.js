@@ -1,7 +1,9 @@
 const studentIntroduction = (student) => {
+  if (typeof student !== "object" || student === null) {
+    return "Invalid";
+  }
   const keys = Object.keys(student);
   if (
-    typeof student !== "object" ||
     !keys.includes("name") ||
     !keys.includes("age") ||
     !keys.includes("course")
