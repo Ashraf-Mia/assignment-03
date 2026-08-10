@@ -11,9 +11,9 @@ const filterActiveUsers = (users) => {
 };
 
 // const allUsers = [{ name: "A" }];
-const allUsers = [
-  { name: "A", isActive: true },
-  { name: "B", isActive: false },
-];
+// const allUsers = [
+//   { name: "A", isActive: true },
+//   { name: "B", isActive: false },
+// ];
 
-console.log(filterActiveUsers(allUsers));
+// console.log(filterActiveUsers(allUsers));

@@ -13,6 +13,6 @@ function bonusScore(scores) {
   }, 0);
   return total;
 }
-// const scoresNumber = [80, 65, 90, 75];
-const scoresNumber = [80, "90", 70];
-console.log(bonusScore(scoresNumber));
+// // const scoresNumber = [80, 65, 90, 75];
+// const scoresNumber = [80, "90", 70];
+// console.log(bonusScore(scoresNumber));

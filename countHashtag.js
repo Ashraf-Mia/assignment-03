@@ -20,6 +20,6 @@ const countHashtags = (caption) => {
   };
   return result;
 };
-const input = "Loving this weather today #sunny #vibes #weekend";
-// const input = ["#fun"];
-console.log(countHashtags(input));
+// const input = "Loving this weather today #sunny #vibes #weekend";
+// // const input = ["#fun"];
+// console.log(countHashtags(input));

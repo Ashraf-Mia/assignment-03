@@ -12,7 +12,6 @@ function generateLeaderboard(students) {
     students.some(
       (u) =>
         typeof u !== "object" ||
-        u === null ||
         !u.hasOwnProperty("name") ||
         !u.hasOwnProperty("score") ||
         typeof u.score !== "number",
@@ -29,11 +28,11 @@ function generateLeaderboard(students) {
   return names.slice(0, 3);
 }
 
-const students = [
-  { name: "Rafi", score: 90 },
-  { name: "Sadia", score: 65 },
-  { name: "Karim", score: 85 },
-  { name: "Nafis", score: 75 },
-];
-// const students = [{ name: "Rafi", score: "90" }];
-console.log(generateLeaderboard(students));
+// const students = [
+//   { name: "Rafi", score: 90 },
+//   { name: "Sadia", score: 65 },
+//   { name: "Karim", score: 85 },
+//   { name: "Nafis", score: 75 },
+// ];
+// // const students = [{ name: "Rafi", score: "90" }];
+// console.log(generateLeaderboard(students));
