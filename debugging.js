@@ -1,4 +1,3 @@
-/* Find and fix every bug. Do not change the function name. */
 function generateLeaderboard(students) {
   if (!Array.isArray(students)) {
     return "Invalid";
@@ -12,6 +11,7 @@ function generateLeaderboard(students) {
     students.some(
       (u) =>
         typeof u !== "object" ||
+        u === null ||
         !u.hasOwnProperty("name") ||
         !u.hasOwnProperty("score") ||
         typeof u.score !== "number",

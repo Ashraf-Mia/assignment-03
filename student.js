@@ -1,5 +1,5 @@
 const studentIntroduction = (student) => {
-  if (typeof student !== "object") {
+  if (typeof student !== "object" || student === null) {
     return "Invalid";
   }
 

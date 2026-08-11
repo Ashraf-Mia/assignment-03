@@ -1,6 +1,6 @@
 //Problem-01: Student Introduction Generator
 const studentIntroduction = (student) => {
-  if (typeof student !== "object") {
+  if (typeof student !== "object" || student === null) {
     return "Invalid";
   }
 
@@ -23,7 +23,12 @@ const filterActiveUsers = (users) => {
     return "Invalid";
   }
 
-  if (users.some((u) => !u.hasOwnProperty("isActive"))) {
+  if (
+    users.some(
+      (u) =>
+        typeof u !== "object" || u === null || !u.hasOwnProperty("isActive"),
+    )
+  ) {
     return "Invalid";
   }
   const activeUser = users.filter((user) => user.isActive);
@@ -65,14 +70,13 @@ function bonusScore(scores) {
   }
   const numberArr = scores.map((num) => num + 10);
 
-  const total = numberArr.reduce((acc, corrent) => {
-    return acc + corrent;
+  const total = numberArr.reduce((acc, current) => {
+    return acc + current;
   }, 0);
   return total;
 }
 
 //Problem-05: Debugging Challenge - AI Leaderboard Generator
-/* Find and fix every bug. Do not change the function name. */
 function generateLeaderboard(students) {
   if (!Array.isArray(students)) {
     return "Invalid";
@@ -86,6 +90,7 @@ function generateLeaderboard(students) {
     students.some(
       (u) =>
         typeof u !== "object" ||
+        u === null ||
         !u.hasOwnProperty("name") ||
         !u.hasOwnProperty("score") ||
         typeof u.score !== "number",

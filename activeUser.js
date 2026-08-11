@@ -3,7 +3,12 @@ const filterActiveUsers = (users) => {
     return "Invalid";
   }
 
-  if (users.some((u) => !u.hasOwnProperty("isActive"))) {
+  if (
+    users.some(
+      (u) =>
+        typeof u !== "object" || u === null || !u.hasOwnProperty("isActive"),
+    )
+  ) {
     return "Invalid";
   }
   const activeUser = users.filter((user) => user.isActive);

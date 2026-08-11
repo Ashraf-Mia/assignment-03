@@ -8,8 +8,8 @@ function bonusScore(scores) {
   }
   const numberArr = scores.map((num) => num + 10);
 
-  const total = numberArr.reduce((acc, corrent) => {
-    return acc + corrent;
+  const total = numberArr.reduce((acc, current) => {
+    return acc + current;
   }, 0);
   return total;
 }
